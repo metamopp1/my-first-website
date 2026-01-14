@@ -1,17 +1,48 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <title>My First Website</title>
-    <link rel="stylesheet" href="style.css">
-  </head>
+<head>
+  <title>My Beginner Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-  <body>
-    <h1>Hello, world!</h1>
-    <p>This is my first website.</p>
+  <!-- MAIN LAYOUT -->
+  <div id="layout-container">
 
-    <button onclick="sayHello()">Click me</button>
+    <!-- SIDEBAR -->
+    <div id="sidebar">
+      <h1>Hello Everyone</h1>
+      <p>Welcome to my blog</p>
+      <img src="images/miranoel.jpg" alt="Me and Noel" width="150">
+      <p>Today, the sun is shining. I decided to treat my mood for the day like a confetti bomb entering a whirlwind.</p>
+      <img src="images/inchair.jpg" alt="Me and Noel in a chair" width="150">
+    </div>
 
-    <script src="script.js"></script>
-  </body>
+    <!-- MAIN CONTENT -->
+    <div id="main-content">
+
+      <!-- FORM TO CREATE NEW POST -->
+      <div id="new-post-form">
+        <h2>Create a New Post</h2>
+        <input type="text" id="post-title" placeholder="Enter headline" /><br><br>
+        <textarea id="post-text" placeholder="Enter your post text"></textarea><br><br>
+
+        <!-- URL IMAGE -->
+        <input type="text" id="post-image-url" placeholder="Enter image URL (optional)" /><br><br>
+
+        <!-- LOCAL IMAGE -->
+        <input type="file" id="post-image-file" accept="image/*"><br><br>
+
+        <button onclick="addNewPost()">Add Post</button>
+      </div>
+
+      <!-- CONTAINER FOR NEW POSTS -->
+      <div id="top-posts"></div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </html>
-<img src="images/miranoel.jpeg" alt="me and Noel" width="300">
